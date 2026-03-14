@@ -1,0 +1,14 @@
+# --- MODELS ---
+models/
+
+# --- DATA ---
+data/calibration/
+data/test/
+
+!data/test/data.yaml
+data/videos/
+
+# --- OUTPUTS ---
+outputs/benchmarks/
+outputs/predictions/
+outputs/videos/

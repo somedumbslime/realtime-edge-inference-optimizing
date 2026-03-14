@@ -1,0 +1,4 @@
+inference:
+  backend: onnx
+  precision: fp32
+  imgsz: 640

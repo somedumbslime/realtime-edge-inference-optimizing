@@ -1,0 +1,12 @@
+# Update paths below to match your local dataset layout.
+# Example layout:
+# data/test/images/*.jpg
+# data/test/labels/*.txt
+
+path: data/test
+train: images
+val: images
+test: images
+
+names:
+  0: soldier

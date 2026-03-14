@@ -1,0 +1,46 @@
+project:
+  name: yolo_edge_optimization
+
+paths:
+  model_pt: models/best_model.pt
+  model_onnx: models/best_model.onnx
+  engine_fp16: models/best_model_fp16.engine
+  engine_int8: models/best_model_int8.engine
+  test_data_yaml: data/test/data.yaml
+  calibration_dir: data/calibration
+  videos_dir: data/videos
+  benchmark_video: data/videos/sample.mp4
+  output_benchmarks: outputs/benchmarks
+  output_predictions: outputs/predictions
+  output_videos: outputs/videos
+
+inference:
+  backend: pytorch
+  precision: fp32
+  device: 0
+  imgsz: 640
+  conf: 0.25
+  iou: 0.45
+  max_det: 300
+  class_names:
+    "0": soldier
+
+benchmark:
+  warmup_frames: 10
+  max_frames: 0
+
+tracking:
+  frame_rate: 30
+  track_thresh: 0.5
+  match_thresh: 0.8
+  track_buffer: 30
+  min_box_area: 10.0
+  iou_fallback_thresh: 0.3
+
+export:
+  onnx_opset: 12
+  simplify: true
+  dynamic: false
+
+tensorrt:
+  workspace_gb: 4

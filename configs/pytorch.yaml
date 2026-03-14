@@ -1,0 +1,4 @@
+inference:
+  backend: pytorch
+  precision: fp32
+  imgsz: 640

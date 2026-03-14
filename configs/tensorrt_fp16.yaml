@@ -1,0 +1,4 @@
+inference:
+  backend: tensorrt
+  precision: fp16
+  imgsz: 640
